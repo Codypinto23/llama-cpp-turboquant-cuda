@@ -10,6 +10,9 @@
 #include "ggml-common.h"
 #include "ggml-impl.h"
 
+#if defined(_WIN32)
+#define _USE_MATH_DEFINES // for M_PI on MSVC
+#endif
 #include <math.h>
 #include <string.h>
 #include <assert.h>
